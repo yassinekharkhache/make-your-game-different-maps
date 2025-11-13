@@ -3,6 +3,7 @@
 A modern implementation of the classic Tetris game using JavaScript, HTML, and CSS.
 
 ## Team Members
+
 - Ayoub Lahmami
 - Yassin Kharkhach
 - Abdelilah Bouchikhi
